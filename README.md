@@ -29,9 +29,3 @@ O **Super Trunfo - Cidades** é um jogo interativo executado no console/terminal
 - **Conversão de Tipos (Casting):** Conversão explícita para precisão em cálculos numéricos.
 
 ---
-
-## 💻 Como Executar o Projeto
-
-1. **Clone o repositório:**
-```bash
-git clone [https://github.com/jonathassantos-eng/super-trunfo-c.git](https://github.com/jonathassantos-eng/super-trunfo-c.git)
